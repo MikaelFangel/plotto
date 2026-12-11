@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Plotto Logo" width="160">
+  <img src="https://raw.githubusercontent.com/altenwald/plotto/main/assets/logo.png" alt="Plotto Logo" width="160">
 </p>
 
 # Plotto
@@ -104,7 +104,7 @@ File.write!(Path.join(__DIR__, "bar_chart.svg"), svg)
 File.write!(Path.join(__DIR__, "bar_chart.png"), png)
 ```
 
-![Bar chart example](examples/bar_chart.png)
+![Bar chart example](https://raw.githubusercontent.com/altenwald/plotto/main/examples/bar_chart.png)
 
 [examples/stacked_bar_chart.exs](examples/stacked_bar_chart.exs) generates a stacked bar chart (`mix run examples/stacked_bar_chart.exs` with `mode: :stacked`):
 
@@ -154,7 +154,7 @@ File.write!(Path.join(__DIR__, "stacked_bar_chart.svg"), svg)
 File.write!(Path.join(__DIR__, "stacked_bar_chart.png"), png)
 ```
 
-![Stacked bar chart example](examples/stacked_bar_chart.png)
+![Stacked bar chart example](https://raw.githubusercontent.com/altenwald/plotto/main/examples/stacked_bar_chart.png)
 
 [examples/line_chart.exs](examples/line_chart.exs) generates a line chart with temperatures crossing negative values (`mix run examples/line_chart.exs`), with a bottom-left legend:
 
@@ -181,11 +181,11 @@ File.write!(Path.join(__DIR__, "line_chart.svg"), svg)
 File.write!(Path.join(__DIR__, "line_chart.png"), png)
 ```
 
-![Line chart example](examples/line_chart.png)
+![Line chart example](https://raw.githubusercontent.com/altenwald/plotto/main/examples/line_chart.png)
 
 [examples/time_series_chart.exs](examples/time_series_chart.exs) generates a time series (`mix run examples/time_series_chart.exs`): the points are placed by `x` (seconds since the Unix epoch, written in UTC with `x_scale: :time`), a `type: :range` series draws the translucent min-max band under each mean line, `y_format` writes the values, `hover: :column` adds one native tooltip per instant listing every series, and `points: false` leaves out the circles. `responsive: true` makes the SVG take the width of its container and `theme: :css` writes the colors of text, axes and grid as `var(--plotto-text, #333333)`, `--plotto-axis` and `--plotto-grid`, so the page can switch to a dark theme without drawing the chart again.
 
-![Time series example](examples/time_series_chart.png)
+![Time series example](https://raw.githubusercontent.com/altenwald/plotto/main/examples/time_series_chart.png)
 
 [examples/candlestick_chart.exs](examples/candlestick_chart.exs) generates a candlestick (OHLC) financial chart (`mix run examples/candlestick_chart.exs`):
 
@@ -209,7 +209,7 @@ File.write!(Path.join(__DIR__, "candlestick_chart.svg"), svg)
 File.write!(Path.join(__DIR__, "candlestick_chart.png"), png)
 ```
 
-![Candlestick chart example](examples/candlestick_chart.png)
+![Candlestick chart example](https://raw.githubusercontent.com/altenwald/plotto/main/examples/candlestick_chart.png)
 
 [examples/server_metrics_chart.exs](examples/server_metrics_chart.exs) generates a multi-series line chart with horizontal and vertical guidelines, percentage suffix, target threshold line, and a bottom horizontal legend (`mix run examples/server_metrics_chart.exs`):
 
@@ -278,7 +278,7 @@ File.write!(Path.join(__DIR__, "server_metrics_chart.svg"), svg)
 File.write!(Path.join(__DIR__, "server_metrics_chart.png"), png)
 ```
 
-![Server metrics chart example](examples/server_metrics_chart.png)
+![Server metrics chart example](https://raw.githubusercontent.com/altenwald/plotto/main/examples/server_metrics_chart.png)
 
 [examples/sales_targets_chart.exs](examples/sales_targets_chart.exs) generates a grouped bar chart with currency prefix, magnitude suffix, target budget guideline, value labels, and a top horizontal legend (`mix run examples/sales_targets_chart.exs`):
 
@@ -327,7 +327,7 @@ File.write!(Path.join(__DIR__, "sales_targets_chart.svg"), svg)
 File.write!(Path.join(__DIR__, "sales_targets_chart.png"), png)
 ```
 
-![Sales targets chart example](examples/sales_targets_chart.png)
+![Sales targets chart example](https://raw.githubusercontent.com/altenwald/plotto/main/examples/sales_targets_chart.png)
 
 [examples/gauge_chart.exs](examples/gauge_chart.exs) generates a single-value horseshoe gauge chart with threshold color zones (`mix run examples/gauge_chart.exs`):
 
@@ -351,7 +351,7 @@ File.write!(Path.join(__DIR__, "gauge_chart.svg"), svg)
 File.write!(Path.join(__DIR__, "gauge_chart.png"), png)
 ```
 
-![Gauge chart example](examples/gauge_chart.png)
+![Gauge chart example](https://raw.githubusercontent.com/altenwald/plotto/main/examples/gauge_chart.png)
 
 [examples/multi_gauge_chart.exs](examples/multi_gauge_chart.exs) generates a concentric multi-value horseshoe gauge chart (`mix run examples/multi_gauge_chart.exs`):
 
@@ -378,7 +378,7 @@ File.write!(Path.join(__DIR__, "multi_gauge_chart.svg"), svg)
 File.write!(Path.join(__DIR__, "multi_gauge_chart.png"), png)
 ```
 
-![Multi-value gauge chart example](examples/multi_gauge_chart.png)
+![Multi-value gauge chart example](https://raw.githubusercontent.com/altenwald/plotto/main/examples/multi_gauge_chart.png)
 
 [examples/pie_chart.exs](examples/pie_chart.exs) generates a classic pie chart with percentage slice labels and a right-middle legend (`mix run examples/pie_chart.exs`):
 
@@ -405,7 +405,7 @@ File.write!(Path.join(__DIR__, "pie_chart.svg"), svg)
 File.write!(Path.join(__DIR__, "pie_chart.png"), png)
 ```
 
-![Pie chart example](examples/pie_chart.png)
+![Pie chart example](https://raw.githubusercontent.com/altenwald/plotto/main/examples/pie_chart.png)
 
 [examples/donut_chart.exs](examples/donut_chart.exs) generates a multi-series concentric donut chart (`mix run examples/donut_chart.exs` with `mode: :donut`):
 
@@ -446,7 +446,7 @@ File.write!(Path.join(__DIR__, "donut_chart.svg"), svg)
 File.write!(Path.join(__DIR__, "donut_chart.png"), png)
 ```
 
-![Donut chart example](examples/donut_chart.png)
+![Donut chart example](https://raw.githubusercontent.com/altenwald/plotto/main/examples/donut_chart.png)
 
 ## Tooltips, Labels and CSS Styling
 
