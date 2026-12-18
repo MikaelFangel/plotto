@@ -349,7 +349,7 @@ defmodule Plotto.SVG.Renderer.LineChart do
         data
         |> Enum.flat_map(& &1.data)
         |> Enum.find(&(slot_key(&1) == key))
-        |> header_text(key, opts)
+        |> header_text(key)
 
       Element.new(
         "rect",
@@ -373,8 +373,8 @@ defmodule Plotto.SVG.Renderer.LineChart do
   defp slot_key(%{x: x}), do: x
   defp slot_key(%{label: label}), do: label
 
-  defp header_text(%{label: label}, _key, _opts), do: label
-  defp header_text(_item, key, _opts), do: to_string(key)
+  defp header_text(%{label: label}, _key), do: label
+  defp header_text(_item, key), do: to_string(key)
 
   defp ordered_labels(data) do
     data
